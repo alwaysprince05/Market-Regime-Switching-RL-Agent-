@@ -9,7 +9,7 @@ Aurora AI is a sophisticated, high-performance market analysis platform that com
 ---
 
 ## 💎 Dashboard Preview
-![Aurora Dashboard Preview](demo_result.png)
+![Aurora Dashboard Preview](dashboard_preview.png)
 *Figure: The Aurora Intelligence Engine identifying market regimes and generating optimized trading signals.*
 
 ---
