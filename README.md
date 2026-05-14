@@ -1,58 +1,75 @@
+# 🌌 Aurora AI: Market Regime Intelligence Platform
 
-# Market Regime Switching RL Agent
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 
-## Developer / Creator
-**tubakhxn**
+Aurora AI is a sophisticated, high-performance market analysis platform that combines **Unsupervised Learning** for regime detection and **Reinforcement Learning (RL)** for adaptive trading strategies. Developed by **Prince Maurya**, this platform navigates complex financial markets by identifying bull, bear, and sideways regimes in real-time.
 
-## What is this project about?
-This project is an adaptive trading bot that combines reinforcement learning (RL) with market regime detection. The agent dynamically switches trading strategies based on detected market regimes (such as bull, bear, sideways, or high volatility). It uses historical price data, engineered features, and unsupervised learning (GMM or KMeans) to classify regimes, then trains an RL agent (DQN or PPO) to optimize trading decisions per regime.
+---
 
-**Relevant Wikipedia links:**
-- [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
-- [Market regime](https://en.wikipedia.org/wiki/Market_regime)
-- [Gaussian mixture model](https://en.wikipedia.org/wiki/Mixture_model)
-- [K-means clustering](https://en.wikipedia.org/wiki/K-means_clustering)
-- [Sharpe ratio](https://en.wikipedia.org/wiki/Sharpe_ratio)
+## 💎 Dashboard Preview
+![Aurora Dashboard Preview](demo_result.png)
+*Figure: The Aurora Intelligence Engine identifying market regimes and generating optimized trading signals.*
 
-## How to fork this project
-1. Click the "Fork" button at the top right of the repository page on GitHub.
-2. Clone your fork to your local machine:
-	```
-	git clone https://github.com/your-username/Market-Regime-Switching-RL-Agent.git
-	```
-3. Install dependencies and follow the usage instructions below.
+---
 
-## Features
-- Loads historical price data (yfinance or CSV)
-- Feature engineering: returns, rolling volatility, moving averages, RSI
-- Regime detection: Gaussian Mixture Model or KMeans (bull, bear, sideways, high vol)
-- Custom RL environment: state = [features + regime], actions = buy/sell/hold, reward = PnL adjusted by risk
-- RL agent: DQN or PPO (stable-baselines3)
-- Strategy switching: agent adapts per regime
-- Visualization: price chart with signals, regime background, equity curve
+## ✨ Key Features
 
-## Project Structure
-- data.py: Data loading utilities
-- features.py: Feature engineering
-- regime.py: Regime detection
-- env.py: Custom RL environment
-- agent.py: RL agent logic
-- train.py: Training loop
-- visualize.py: Plotting and metrics
+- **🔍 Intelligent Regime Detection**: Uses **Gaussian Mixture Models (GMM)** and **K-Means Clustering** to segment market states based on returns, volatility, and technical indicators.
+- **🤖 Adaptive RL Agents**: Integrated with **Proximal Policy Optimization (PPO)** and **Deep Q-Networks (DQN)** from `stable-baselines3` for dynamic decision making.
+- **📈 Advanced Feature Engineering**: Custom pipeline for computing Rolling Volatility, RSI, and Moving Averages with high-precision error handling.
+- **📊 Premium Analytics Interface**: A professional-grade **Streamlit** dashboard featuring:
+  - **Glassmorphism Design**: High-contrast, modern dark-mode aesthetic.
+  - **Interactive Plotly Charts**: Multi-layer visualizations of market states and cumulative portfolio growth.
+  - **Live Risk Metrics**: Real-time calculation of Sharpe Ratio, Annualized Volatility, and Net Asset Value (NAV).
 
-## Requirements
-- Python 3.8+
-- pandas, numpy, matplotlib, scikit-learn, gymnasium, yfinance, stable-baselines3
+---
 
-## Usage
-1. Install dependencies: `pip install -r requirements.txt`
-2. Prepare data in `data.py`
-3. Engineer features in `features.py`
-4. Detect regimes in `regime.py`
-5. Train agent with `train.py`
-6. Visualize results with `visualize.py`
+## 🏗️ Project Architecture
 
-## Output
-- Trained RL agent
-- Performance metrics (Sharpe ratio, drawdown)
-- Clean plots
+| Component | Description |
+| :--- | :--- |
+| `dashboard.py` | The main AURORA Intelligence interface. |
+| `data.py` | Robust market data ingestion via yfinance and local CSV. |
+| `regime.py` | Unsupervised learning models for regime classification. |
+| `env.py` | Custom Gymnasium-based financial trading environment. |
+| `agent.py` | RL agent configurations and hyperparameters. |
+| `features.py` | Technical indicator and feature engineering pipeline. |
+
+---
+
+## 🚀 Installation & Usage
+
+### 1. Clone & Initialize
+```bash
+git clone https://github.com/alwaysprince05/Market-Regime-Switching-RL-Agent.git
+cd Market-Regime-Switching-RL-Agent
+```
+
+### 2. Setup Environment
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 3. Launch the Intelligence Engine
+```bash
+streamlit run dashboard.py
+```
+
+---
+
+## 📊 Performance Indicators
+The platform focuses on institutional-grade metrics:
+- **Sharpe Ratio**: Measure of risk-adjusted return.
+- **Max Drawdown**: Evaluation of downside risk.
+- **Alpha vs. B&H**: Direct comparison against standard benchmark strategies.
+
+---
+
+## 📜 License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Developed with 💎 by **Prince Maurya**.
